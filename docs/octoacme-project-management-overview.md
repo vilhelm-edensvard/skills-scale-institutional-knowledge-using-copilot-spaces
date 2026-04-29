@@ -19,6 +19,12 @@ Applies to all cross-functional projects that deliver product features, services
 - Developers: implement features, collaborate on design and testability.
 - QA/Testing: validate quality and acceptance criteria.
 - Stakeholders: provide inputs and approvals.
+- Additional roles to consider for projects (documented in docs/octoacme-roles-and-personas.md):
+  - UX Designer
+  - Technical Writer
+  - QA Lead
+  - DevOps / Platform Engineer
+  - Customer Success Manager
 
 ## Key Artifacts
 - Project Charter / One-pager
